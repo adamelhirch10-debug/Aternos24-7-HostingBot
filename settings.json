@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "BeniSMP.aternos.me",
+    "port": 20321,
     "version": "",
     "try-creative": false
   },
